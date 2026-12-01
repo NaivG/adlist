@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: AKhpEdvoGfYGa8IryV6e0A
-! Version: 202611291942
+! Checksum: hZ2FBPiFjArf6xx79YeS8Q
+! Version: 202612010044
 ! Title: EasyPrivacy
-! Last modified: 29 Nov 2026 19:42 UTC
+! Last modified: 01 Dec 2026 00:44 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -1336,7 +1336,6 @@
 /InsightTrk/tracker.do?
 /insitemetrics/uRMJ/ujutilv2sll.js
 /instantpage.js
-/instart.js
 /intake/v2/rum.js
 /interaction/beacon
 /intercept/intercept.js
@@ -2471,7 +2470,6 @@
 /tc_analytics.min.js
 /tccl.min.js
 /tck/gif/*
-/teal-comscore-
 /teal-gcianalytics-
 /TeaLeaf.js
 /tealeaf.min.js
@@ -2574,6 +2572,7 @@
 /track_pixel?
 /track_proxy?
 /track_stat?
+/track_ua.gif?
 /track_video.php?id=
 /track_visit.js
 /track_visit?
@@ -2604,7 +2603,6 @@
 /tracking/airdog
 /tracking/common.html
 /tracking/cookies?
-/tracking/digitaldata.js
 /tracking/events/*
 /tracking/events?
 /tracking/freewheel/*
@@ -2626,7 +2624,6 @@
 /tracking?referrer
 /Tracking?t=
 /tracking?vs=
-/tracking_id_
 /tracking_pixel
 /tracking_unitary/*
 /trackingApi?type=
@@ -2635,8 +2632,6 @@
 /trackingCode.js
 /trackingcookies.
 /trackingDTM.js
-/trackingEventsBlocks/*
-/trackingFooter.js
 /trackingGA.js
 /TrackingHandler.js
 /trackingheader.js
@@ -2951,7 +2946,6 @@
 /wtrack?event=
 /wup?cid=
 /wwwcount.cgi?
-/wxhawkeye.js
 /wysistat.js
 /x.gif?
 /x0k461/e6c1b/xc9
@@ -3010,6 +3004,7 @@
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
+://dd.*/tags.js
 ://dwh-prod.*/de.npg/
 ://elqtrk.
 ://fallback.*/collector
@@ -8589,6 +8584,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdnma.com/apps/capture.js
 ||cdnplanet.com/static/rum/rum.js
 ||cdns.brsrvr.com^
+||cdnweb.aoscdn.com/wxhawk.js
 ||cdp.sph.com.sg/activation/activation.js
 ||ceros.com/a?data
 ||cert.tryggehandel.net/ping
@@ -14721,6 +14717,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||support.github.com/session/event
 ||support.github.com/session/user
 ||support.google.com/apis/logjourney
+||support.roku.com/api/1.0/uma
 ||svcs.ebay.com/ufeservice/v1/metrics
 ||swarm.video/stats/
 ||swasc.homedepot.com^$ping
@@ -14929,6 +14926,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||tracking.shopstyle.com^
 ||tracking.unrealengine.com^
 ||tracking.wallapop.com^
+||tracking.wellhub.com^
 ||trackr.vivenu.com^
 ||tradingview-widget.com/static/bundles/embed/snowplow-embed-widget-tracker.$script
 ||tradingview.com/ping
@@ -51605,6 +51603,8 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||ens.tagblatt.ch^
 ||epimetheus.navigator.web.de^
 ||epochtimes.de/epoch-mp/epoch_mp.min.js
+||erizun.suedostschweiz.ch/e/
+||erizun.suedostschweiz.ch/i/
 ||eum.instana.rewe-group.com^
 ||event-collector.prd.data.s.joyn.de^
 ||events.limango.com^
@@ -53948,6 +53948,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 @@||maxmind.com^*/geoip2.js$domain=bandai-hobby.net|boostedboards.com|donorschoose.org|driftinnovation.com|fallout4.com|ibanez.com|instamed.com|metronews.ca|mtv.com.lb|runningheroes.com|tama.com|teslamotors.com
 @@||mbe.modelica.university/_next/static/*/pages/pageview.js$~third-party
 @@||mclo.gs/js/logview.js$~third-party
+@@||meowwolf.com/cdn-cgi/zaraz/s.js$script,~third-party
 @@||metrics.bangbros.com/tk.js$~third-party
 @@||mixpanel.com/public/$subdocument,domain=iframely.net
 @@||mlbstatic.com/mlb.com/adobe-analytics/$script,domain=mlb.com
